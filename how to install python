@@ -1,5 +1,6 @@
 
 sudo apt update
+check if it has a .env file first
 1. Install venv
 sudo apt update -y
 sudo apt install python3-venv -y
