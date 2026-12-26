@@ -1,4 +1,6 @@
-# 1. Install venv
+
+sudo apt update
+1. Install venv
 sudo apt update -y
 sudo apt install python3-venv -y
 
@@ -10,3 +12,6 @@ source .venv/bin/activate
 
 # 4. Install dependencies
 pip install -r requirements.txt
+
+
+there is .env files. what is it
